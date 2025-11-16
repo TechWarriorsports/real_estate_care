@@ -1,4 +1,4 @@
-RealEstateCare Inspectie Applicatie – Prototype
+RealEstateCare Inspectie Applicatie Prototype
 
 Voor de RealEstateCare case heb ik een prototype gemaakt met Vue 3. Het idee is simpel: inspecteurs kunnen hun werk digitaal doen. Er is een overzicht van openstaande en afgeronde inspecties. Je kunt per inspectie details invullen zoals schade, onderhoud, installaties en aanpassingen. Ook kun je er foto’s bijzetten, maar die foto’s zelf worden niet opgeslagen, alleen de info eromheen.
 
@@ -52,5 +52,14 @@ Wat nog niet werkt
 Data gaat verloren bij refresh.
 Foto’s worden niet echt geüpload.
 Login en 2FA zijn hardcoded.
-CRUD ontbreekt (geen nieuwe inspecties maken of verwijderen).
+CRUD ontbreekt waardoor je geen data kan aanpassen of opslaan.
 Geen real-time functies zoals websockets.
+
+Gebruikte onderdelen plus editors
+
+Voor dit project heb ik de volgende onderdelen gebruikt:
+Visual Studio Code als editor + sublime tekst.
+Node.js + npm voor package beheer.
+Vite voor de dev-server en productie build.
+Vue 3 + Pinia en Vue Router als framework.
+Tailwind CSS voor de styling van de applicatie.
