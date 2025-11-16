@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --rec-teal: #00AAA2;       /* rgb(0,170,162) */
+  --rec-ink: #293439;        /* rgb(41,52,57) logo-tekst */
+  --rec-slate: #475E6C;      /* secundaire donkere tint uit sheet */
+  --rec-almost-black: #141B1F;
+  --rec-bg: #F7FAFC;
+}
+.rec-text    { color: var(--rec-ink); }
+.rec-teal    { color: var(--rec-teal); }
+.rec-bg      { background: var(--rec-bg); }
+.rec-btn     { background: var(--rec-teal); color:#fff; }
+.rec-btn:hover{ filter: brightness(0.95); }
+.rec-card    { background:#fff; border:1px solid #e5e7eb; border-radius:12px; }
+
+.rec-card {
+  background:#fff;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:2rem;              /* extra ruimte */
+  box-shadow:0 4px 12px rgba(0,0,0,0.1); /* subtiele shadow */
+}
+
+.rec-btn {
+  background: var(--rec-teal);
+  color:#fff;
+  display:block;
+  width:100%;                /* altijd breed */
+  padding:0.75rem 1rem;
+  border-radius:8px;
+  text-align:center;
+  font-weight:600;
+}
+.rec-btn:hover{
+  filter: brightness(0.95);
+}
+
+.rec-text-title {
+  font-size:1.5rem;          /* grotere titels */
+  font-weight:700;
+  margin-bottom:1rem;
+}
+
+.rec-card label {
+  display:block;
+  margin-bottom:0.25rem;   /* ruimte onder label */
+  font-weight:500;
+}
+
+.rec-card input {
+  display:block;
+  width:100%;
+  margin-bottom:1rem;      /* ruimte onder elk inputveld */
+  padding:0.5rem 0.75rem;
+  border:1px solid #d1d5db;
+  border-radius:0.375rem;
+}
+
+.rec-card button {
+  margin-top:1rem;         /* extra ruimte boven de knop */
+}
+
+.nav-link {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--rec-ink);
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+  background: #f0f0f0;
+}
+
+.nav-link--active {
+  background: var(--rec-teal);
+  color: #fff !important;
+}
