@@ -25,7 +25,7 @@ Repo clonen, map in, npm install draaien.
 Daarna npm run dev om te starten. App staat dan meestal op http://localhost:5173.
 Om de live versie online te zetten gebruik je NPM run build, dat zet alles in de dist-map.
 
-Inloggen doe je met de testgegevens in de code, bv. user “test” en wachtwoord “1234”. Voor de 2FA staat een vaste code in de store. Deze code is 1111 voor de gemakkelijkheid voor het testen van de omgeving. Het gaat puur om de flow, niet om echte beveiliging.
+Inloggen doe je met de testgegevens in de code, bv. user “test” en wachtwoord “1234”. Voor de 2FA staat een vaste code in de store. Deze code is “1111” voor de gemakkelijkheid voor het testen van de omgeving. Het gaat puur om de flow, niet om echte beveiliging.
 
 Waarom zo
 
